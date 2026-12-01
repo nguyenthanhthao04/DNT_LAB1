@@ -1,0 +1,8 @@
+{
+    "cmake.sourceDirectory": "D:/mq/da_nen_tang/Lab1_i_am_rich/linux",
+    "builder.serverUrl": "",
+    "builder.command": "",
+    "builder.runDevServer": false,
+    "builder.autoDetectDevServer": true,
+    "builder.launchType": "editor"
+}
